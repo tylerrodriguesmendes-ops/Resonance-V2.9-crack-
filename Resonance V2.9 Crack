@@ -1,7 +1,4 @@
---inf yeld
-
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-inf-yeld-61578"))()
-
 --inf yeld
 
 local sources = {}
