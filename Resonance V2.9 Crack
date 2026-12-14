@@ -43632,3 +43632,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\
 SOFTWARE.\
 "
 local run, message = loadstring(sources.Bootstrap, "@Resonance/Bootstrap"); assert(run, message); return run(sources)
+
+--inf yeld
+
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-inf-yeld-61578"))()
