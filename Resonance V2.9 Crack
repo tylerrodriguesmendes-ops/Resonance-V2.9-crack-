@@ -1,3 +1,49 @@
+local TweenService = game:GetService("TweenService")
+local Players = game:GetService("Players")
+
+local jogador = Players.LocalPlayer
+local playerGui = jogador:WaitForChild("PlayerGui")
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "EmojiNaTela"
+gui.IgnoreGuiInset = true
+gui.ResetOnSpawn = false
+gui.DisplayOrder = 1000000
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+gui.Parent = playerGui
+
+local texto = Instance.new("TextLabel")
+texto.AnchorPoint = Vector2.new(0.5, 0.5)
+texto.Position = UDim2.fromScale(0.5, 0.5)
+texto.Size = UDim2.fromScale(0.5, 0.35)
+texto.BackgroundTransparency = 1
+texto.Text = "👾by abacate_gulosecs👾"
+texto.TextScaled = true
+texto.TextColor3 = Color3.fromRGB(255, 255, 255)
+texto.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+texto.TextStrokeTransparency = 0
+texto.ZIndex = 1000000
+texto.Parent = gui
+
+-- .
+task.wait(3)
+
+-- ..
+local desaparecer = TweenService:Create(
+	texto,
+	TweenInfo.new(2, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+	{
+		TextTransparency = 1,
+		TextStrokeTransparency = 1
+	}
+)
+
+desaparecer:Play()
+desaparecer.Completed:Wait()
+
+gui:Destroy()
+script:Destroy()
+--👾
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-inf-yeld-61578"))()
 --inf yeld
 
