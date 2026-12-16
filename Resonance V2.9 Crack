@@ -44,9 +44,6 @@ desaparecer.Completed:Wait()
 gui:Destroy()
 script:Destroy()
 --👾
-loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-inf-yeld-61578"))()
---inf yeld
-
 local sources = {}
 sources["Intro"] = "local Intro = {}\
 \
